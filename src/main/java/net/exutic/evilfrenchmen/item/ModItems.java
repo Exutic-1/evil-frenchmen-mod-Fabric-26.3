@@ -1,0 +1,32 @@
+package net.exutic.evilfrenchmen.item;
+
+import net.exutic.evilfrenchmen.EvilFrenchmen;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTabOutput;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.CreativeModeTabs;
+
+import java.util.function.Function;
+
+public class ModItems {
+    public static final Item GUM = registerItem("gum", Item::new);
+
+
+    private static Item registerItem(String name, Function<Item.Properties, Item> function) {
+        return Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(EvilFrenchmen.MOD_ID, name),
+                function.apply(new Item.Properties().setId(ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(EvilFrenchmen.MOD_ID, name)))));
+    }
+
+    public static void registerModItems() {
+        EvilFrenchmen.LOGGER.info("Registering mod items for " + EvilFrenchmen.MOD_ID);
+
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register((FabricCreativeModeTabOutput output) -> {
+            output.accept(GUM);
+        });
+    }
+}
