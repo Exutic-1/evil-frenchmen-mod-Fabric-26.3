@@ -15,6 +15,8 @@ import java.util.function.Function;
 
 public class ModItems {
     public static final Item GUM = registerItem("gum", Item::new);
+    public static final Item POO = registerItem("poo", Item::new);
+    public static final Item BROKEN_BOTTLE = registerItem("broken_bottle", Item::new);
 
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
@@ -27,6 +29,8 @@ public class ModItems {
 
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register((FabricCreativeModeTabOutput output) -> {
             output.accept(GUM);
+            output.accept(POO);
+            output.accept(BROKEN_BOTTLE);
         });
     }
 }
