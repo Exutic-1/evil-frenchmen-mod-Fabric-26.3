@@ -1,6 +1,7 @@
 package net.exutic.evilfrenchmen;
 
 import net.exutic.evilfrenchmen.item.ModItems;
+import net.exutic.evilfrenchmen.tabs.EvilFrenchmenTabs;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
@@ -19,6 +20,7 @@ public class EvilFrenchmen implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModItems.registerModItems();
+		EvilFrenchmenTabs.registerTabs();
 	}
 
 	public static Identifier id(String path) {

@@ -1,6 +1,8 @@
 {
   "item.evil-frenchmen.gum": "Gum",
   "item.evil-frenchmen.poo": "Poo",
-  "item.evil-frenchmen.broken_bottle:": "Broken Bottle"
+  "item.evil-frenchmen.broken_bottle": "Broken Bottle",
+
+  "creativeTab.evil-frenchmen": "Evil Frenchmen"
 
 }
