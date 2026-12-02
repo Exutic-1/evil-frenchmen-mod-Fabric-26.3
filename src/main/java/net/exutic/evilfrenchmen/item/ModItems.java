@@ -1,6 +1,7 @@
 package net.exutic.evilfrenchmen.item;
 
 import net.exutic.evilfrenchmen.EvilFrenchmen;
+import net.exutic.evilfrenchmen.food.ModFoods;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTabOutput;
 import net.minecraft.core.Registry;
@@ -17,6 +18,9 @@ public class ModItems {
     public static final Item GUM = registerItem("gum", Item::new);
     public static final Item POO = registerItem("poo", Item::new);
     public static final Item BROKEN_BOTTLE = registerItem("broken_bottle", Item::new);
+
+    public static final Item HARD_TACK = registerItem("hard_tack", properties -> new Item(properties
+            .food(ModFoods.HARD_TACK, ModFoods.HARD_TACK_CONSUMABLE)));
 
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
