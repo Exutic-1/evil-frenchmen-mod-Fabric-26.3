@@ -25,6 +25,8 @@ public class EvilFrenchmenTabs {
                 output.accept(ModItems.POO);
                 output.accept(ModItems.BROKEN_BOTTLE);
                 output.accept(ModItems.HARD_TACK);
+                output.accept(ModItems.GRAPES);
+                output.accept(ModItems.VERJUICE);
             })
             .build();
 

@@ -21,6 +21,10 @@ public class ModItems {
 
     public static final Item HARD_TACK = registerItem("hard_tack", properties -> new Item(properties
             .food(ModFoods.HARD_TACK, ModFoods.HARD_TACK_CONSUMABLE)));
+    public static final Item GRAPES = registerItem("grapes", properties -> new Item(properties
+            .food(ModFoods.GRAPES)));
+    public static final Item VERJUICE = registerItem("verjuice", properties -> new Item(properties
+            .food(ModFoods.VERJUICE, ModFoods.VERJUICE_CONSUMABLE)));
 
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {

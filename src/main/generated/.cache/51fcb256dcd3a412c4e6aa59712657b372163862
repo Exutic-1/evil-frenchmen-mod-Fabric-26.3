@@ -1,7 +1,13 @@
 // 26.3	-999999999-01-01T00:00:00	Evil Frenchmen/Model Definitions
 b7d7d4ea1331e8a192614289f01242f45776fcb8 assets/evil-frenchmen/items/broken_bottle.json
+ece8f41d35c8abe091e04296e0d9b71c5b27fb3a assets/evil-frenchmen/items/grapes.json
 dbc57d625e80e047f4f658d0064f81d552702e1e assets/evil-frenchmen/items/gum.json
+fbdabda835847ac51d7b0977aa8d466065fb2c8e assets/evil-frenchmen/items/hard_tack.json
 712072c570bfd3d8d9a83988839e6bae2a72aa1c assets/evil-frenchmen/items/poo.json
+3a28a936d6d5376a019bdbc959e7a036e7211f68 assets/evil-frenchmen/items/verjuice.json
 7df607967395d4d3f8a8959b694112fcb7a9495b assets/evil-frenchmen/models/item/broken_bottle.json
+e2502e8fe911d38ba976d14cdeaca3b726da73e1 assets/evil-frenchmen/models/item/grapes.json
 30049a14e869e687affefa02a232afd144060af2 assets/evil-frenchmen/models/item/gum.json
+522434fae09a30055b7c412c7c8de64ce148d365 assets/evil-frenchmen/models/item/hard_tack.json
 0c61601d25a0e0d5470fabb4ec8d04cde2c5e327 assets/evil-frenchmen/models/item/poo.json
+691a83af5ca356c14d5884c90c7efddf557a6515 assets/evil-frenchmen/models/item/verjuice.json
