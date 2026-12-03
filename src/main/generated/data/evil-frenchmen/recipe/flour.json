@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "frenchmen",
+  "ingredients": [
+    "minecraft:wheat_seeds"
+  ],
+  "result": {
+    "id": "evil-frenchmen:flour"
+  }
+}

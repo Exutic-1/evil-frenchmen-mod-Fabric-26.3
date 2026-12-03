@@ -68,11 +68,20 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .requires(ModItems.GRAPES)
                         .requires(Items.GLASS_BOTTLE)
                         .group("frenchmen")
+                        .unlockedBy("has_grapes", has(ModItems.GRAPES))
                         .save(output);
 
                 shapeless(RecipeCategory.FOOD, ModItems.FLOUR, 1)
                         .requires(Items.WHEAT_SEEDS)
                         .group("frenchmen")
+                        .unlockedBy("wheat_seeds", has(ModItems.GRAPES))
+                        .save(output);
+
+                shapeless(RecipeCategory.FOOD, ModItems.DOUGH, 1)
+                        .requires(ModItems.FLOUR)
+                        .requires(Items.WATER_BUCKET)
+                        .group("frenchmen")
+                        .unlockedBy("has_flour", has(ModItems.GRAPES))
                         .save(output);
 
             }

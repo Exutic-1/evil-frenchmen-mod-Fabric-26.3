@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.3,
+  "group": "frenchmen",
+  "ingredient": "evil-frenchmen:dough",
+  "result": {
+    "id": "evil-frenchmen:hard_tack"
+  }
+}

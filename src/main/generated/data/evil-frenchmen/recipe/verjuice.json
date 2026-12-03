@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "frenchmen",
+  "ingredients": [
+    "evil-frenchmen:grapes",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "evil-frenchmen:verjuice"
+  }
+}

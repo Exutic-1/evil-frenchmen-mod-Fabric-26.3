@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "evil-frenchmen:flour"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "wheat_seeds": {
+      "conditions": {
+        "items": [
+          {
+            "items": "evil-frenchmen:grapes"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "wheat_seeds"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "evil-frenchmen:flour"
+    ]
+  }
+}

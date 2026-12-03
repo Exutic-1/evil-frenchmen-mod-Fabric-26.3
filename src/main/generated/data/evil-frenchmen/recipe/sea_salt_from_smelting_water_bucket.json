@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.3,
+  "group": "frenchmen",
+  "ingredient": "minecraft:water_bucket",
+  "result": {
+    "id": "evil-frenchmen:sea_salt"
+  }
+}
