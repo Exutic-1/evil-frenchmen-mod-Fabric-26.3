@@ -28,5 +28,6 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerators.generateFlatItem(ModItems.DOUGH, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.FLOUR, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.SEA_SALT, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.FRENCHMAN_SPAWN_EGG, ModelTemplates.FLAT_ITEM);
     }
 }

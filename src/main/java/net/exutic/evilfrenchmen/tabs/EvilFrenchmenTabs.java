@@ -30,6 +30,7 @@ public class EvilFrenchmenTabs {
                 output.accept(ModItems.DOUGH);
                 output.accept(ModItems.FLOUR);
                 output.accept(ModItems.SEA_SALT);
+                output.accept(ModItems.FRENCHMAN_SPAWN_EGG);
             })
             .build();
 

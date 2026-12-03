@@ -3,6 +3,8 @@
   "item.evil-frenchmen.poo": "Poo",
   "item.evil-frenchmen.broken_bottle": "Broken Bottle",
 
+  "item.evil-frenchmen.frenchman_spawn_egg": "Frenchman Spawn Egg",
+
   "item.evil-frenchmen.hard_tack": "Hard Tack",
   "item.evil-frenchmen.grapes": "Grapes",
   "item.evil-frenchmen.verjuice": "Verjuice",
@@ -10,6 +12,8 @@
   "item.evil-frenchmen.flour": "Flour",
   "item.evil-frenchmen.sea_salt": "Sea Salt",
 
-  "creativeTab.evil-frenchmen": "Evil Frenchmen"
+  "creativeTab.evil-frenchmen": "Evil Frenchmen",
+
+  "entity.evil-frenchmen.frenchman": "Frenchman"
 
 }
