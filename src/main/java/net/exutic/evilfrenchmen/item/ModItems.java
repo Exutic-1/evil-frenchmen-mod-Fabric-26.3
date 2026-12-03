@@ -18,6 +18,10 @@ public class ModItems {
     public static final Item GUM = registerItem("gum", Item::new);
     public static final Item POO = registerItem("poo", Item::new);
     public static final Item BROKEN_BOTTLE = registerItem("broken_bottle", Item::new);
+    public static final Item DOUGH = registerItem("dough", Item::new);
+    public static final Item FLOUR = registerItem("flour", Item::new);
+    public static final Item SEA_SALT = registerItem("sea_salt", Item::new);
+
 
     public static final Item HARD_TACK = registerItem("hard_tack", properties -> new Item(properties
             .food(ModFoods.HARD_TACK, ModFoods.HARD_TACK_CONSUMABLE)));

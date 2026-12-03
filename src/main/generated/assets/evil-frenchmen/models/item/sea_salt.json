@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "evil-frenchmen:item/sea_salt"
+  }
+}
