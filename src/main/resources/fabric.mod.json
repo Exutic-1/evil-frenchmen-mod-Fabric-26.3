@@ -18,6 +18,9 @@
 		"main": [
 			"net.exutic.evilfrenchmen.EvilFrenchmen"
 		],
+		"client": [
+			"net.exutic.evilfrenchmen.EvilFrenchmenClient"
+		],
 		"fabric-datagen": [
 			"net.exutic.evilfrenchmen.EvilFrenchmenDataGenerator"
 		]
