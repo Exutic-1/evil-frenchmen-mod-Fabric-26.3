@@ -1,5 +1,7 @@
 package net.exutic.evilfrenchmen;
 
+import net.exutic.evilfrenchmen.datagen.ModBlockLootTableProvider;
+import net.exutic.evilfrenchmen.datagen.ModBlockTagsProvider;
 import net.exutic.evilfrenchmen.datagen.ModModelProvider;
 import net.exutic.evilfrenchmen.datagen.ModRecipeProvider;
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
@@ -12,5 +14,6 @@ public class EvilFrenchmenDataGenerator implements DataGeneratorEntrypoint {
 
 		pack.addProvider(ModModelProvider::new);
 		pack.addProvider(ModRecipeProvider::new);
+		pack.addProvider(ModBlockTagsProvider::new);
 	}
 }

@@ -1,6 +1,7 @@
 package net.exutic.evilfrenchmen.tabs;
 
 import net.exutic.evilfrenchmen.EvilFrenchmen;
+import net.exutic.evilfrenchmen.block.ModBlocks;
 import net.exutic.evilfrenchmen.item.ModItems;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.minecraft.core.Registry;
@@ -32,6 +33,9 @@ public class EvilFrenchmenTabs {
                 output.accept(ModItems.SEA_SALT);
                 output.accept(ModItems.FRENCHMAN_SPAWN_EGG);
                 output.accept(ModItems.HAUSSMANN_SPAWN_EGG);
+
+                output.accept(ModBlocks.NIGHT_SOIL);
+                output.accept(ModBlocks.GARBAGE_HEAP);
             })
             .build();
 

@@ -1,5 +1,6 @@
 package net.exutic.evilfrenchmen.datagen;
 
+import net.exutic.evilfrenchmen.block.ModBlocks;
 import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.minecraft.client.data.models.BlockModelGenerators;
@@ -14,6 +15,8 @@ public class ModModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockModelGenerators) {
+        blockModelGenerators.createTrivialCube(ModBlocks.NIGHT_SOIL);
+        blockModelGenerators.createTrivialCube(ModBlocks.GARBAGE_HEAP);
 
     }
 

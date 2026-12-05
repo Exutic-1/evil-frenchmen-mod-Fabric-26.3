@@ -1,6 +1,6 @@
 {
   "item.evil-frenchmen.gum": "Gum",
-  "item.evil-frenchmen.poo": "Poo",
+  "item.evil-frenchmen.poo": "Poop",
   "item.evil-frenchmen.broken_bottle": "Broken Bottle",
 
   "item.evil-frenchmen.frenchman_spawn_egg": "Frenchman Spawn Egg",
@@ -14,6 +14,9 @@
   "item.evil-frenchmen.sea_salt": "Sea Salt",
 
   "creativeTab.evil-frenchmen": "Evil Frenchmen",
+
+  "block.evil-frenchmen.night_soil": "Night Soil",
+  "block.evil-frenchmen.garbage_heap": "Garbage Heap",
 
   "entity.evil-frenchmen.frenchman": "Frenchman",
   "entity.evil-frenchmen.haussmann": "Haussmann"
