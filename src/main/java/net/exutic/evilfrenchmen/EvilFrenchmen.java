@@ -2,6 +2,7 @@ package net.exutic.evilfrenchmen;
 
 import net.exutic.evilfrenchmen.entity.ModEntities;
 import net.exutic.evilfrenchmen.entity.custom.FrenchmanEntity;
+import net.exutic.evilfrenchmen.entity.custom.HaussmannEntity;
 import net.exutic.evilfrenchmen.item.ModItems;
 import net.exutic.evilfrenchmen.tabs.EvilFrenchmenTabs;
 import net.fabricmc.api.ModInitializer;
@@ -26,6 +27,7 @@ public class EvilFrenchmen implements ModInitializer {
 		ModEntities.registerModEntities();
 
 		FabricDefaultAttributeRegistry.register(ModEntities.FRENCHMAN, FrenchmanEntity.createAttributes());
+		FabricDefaultAttributeRegistry.register(ModEntities.HAUSSMANN, HaussmannEntity.createAttributes());
 	}
 
 	public static Identifier id(String path) {
