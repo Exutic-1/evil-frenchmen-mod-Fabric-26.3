@@ -20,7 +20,7 @@ import net.minecraft.world.level.storage.loot.providers.number.ints.UniformGener
 import java.util.concurrent.CompletableFuture;
 
 public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
-    protected ModBlockLootTableProvider(FabricPackOutput packOutput, CompletableFuture<HolderLookup.Provider> registriesFuture) {
+    public ModBlockLootTableProvider(FabricPackOutput packOutput, CompletableFuture<HolderLookup.Provider> registriesFuture) {
         super (packOutput, registriesFuture);
     }
 
