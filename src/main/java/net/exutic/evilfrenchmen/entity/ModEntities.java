@@ -2,6 +2,7 @@ package net.exutic.evilfrenchmen.entity;
 
 import net.exutic.evilfrenchmen.EvilFrenchmen;
 import net.exutic.evilfrenchmen.entity.custom.FrenchmanEntity;
+import net.exutic.evilfrenchmen.entity.custom.HaussmannEntity;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -19,9 +20,9 @@ public class ModEntities {
     public static final EntityType<FrenchmanEntity> FRENCHMAN = Registry.register(BuiltInRegistries.ENTITY_TYPE,
             Identifier.fromNamespaceAndPath(EvilFrenchmen.MOD_ID, "frenchman"),
             EntityType.Builder.of(FrenchmanEntity::new, MobCategory.CREATURE).sized(1f, 2f).build(FRENCHMAN_KEY));
-    public static final EntityType<FrenchmanEntity> HAUSSMANN = Registry.register(BuiltInRegistries.ENTITY_TYPE,
+    public static final EntityType<HaussmannEntity> HAUSSMANN = Registry.register(BuiltInRegistries.ENTITY_TYPE,
             Identifier.fromNamespaceAndPath(EvilFrenchmen.MOD_ID, "haussmann"),
-            EntityType.Builder.of(FrenchmanEntity::new, MobCategory.CREATURE).sized(1f, 2f).build(HAUSSMANN_KEY));
+            EntityType.Builder.of(HaussmannEntity::new, MobCategory.CREATURE).sized(1f, 2f).build(HAUSSMANN_KEY));
 
     public static void registerModEntities() {
         EvilFrenchmen.LOGGER.info("Registering mod entities for " + EvilFrenchmen.MOD_ID);
