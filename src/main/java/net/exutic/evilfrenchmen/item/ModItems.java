@@ -23,6 +23,7 @@ public class ModItems {
     public static final Item DOUGH = registerItem("dough", Item::new);
     public static final Item FLOUR = registerItem("flour", Item::new);
     public static final Item SEA_SALT = registerItem("sea_salt", Item::new);
+    public static final Item FRANC = registerItem("franc", Item::new);
 
 
     public static final Item HARD_TACK = registerItem("hard_tack", properties -> new Item(properties
@@ -31,6 +32,8 @@ public class ModItems {
             .food(ModFoods.GRAPES)));
     public static final Item VERJUICE = registerItem("verjuice", properties -> new Item(properties
             .food(ModFoods.VERJUICE, ModFoods.VERJUICE_CONSUMABLE)));
+    public static final Item PETIT_SALE = registerItem("petit_sale", properties -> new Item(properties
+            .food(ModFoods.PETIT_SALE)));
 
     public static final Item FRENCHMAN_SPAWN_EGG = registerItem("frenchman_spawn_egg", properties -> new SpawnEggItem(properties
             .spawnEgg(ModEntities.FRENCHMAN)));

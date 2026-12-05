@@ -84,6 +84,15 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy("has_flour", has(ModItems.GRAPES))
                         .save(output);
 
+                shapeless(RecipeCategory.FOOD, ModItems.PETIT_SALE, 1)
+                        .requires(ModItems.SEA_SALT)
+                        .requires(Items.COOKED_PORKCHOP)
+                        .requires(Items.CARROT)
+                        .requires(Items.BROWN_MUSHROOM)
+                        .group("frenchmen")
+                        .unlockedBy("has_porkchop", has(Items.COOKED_PORKCHOP))
+                        .save(output);
+
             }
         };
     }

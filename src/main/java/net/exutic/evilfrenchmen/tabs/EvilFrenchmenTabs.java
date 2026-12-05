@@ -33,6 +33,8 @@ public class EvilFrenchmenTabs {
                 output.accept(ModItems.SEA_SALT);
                 output.accept(ModItems.FRENCHMAN_SPAWN_EGG);
                 output.accept(ModItems.HAUSSMANN_SPAWN_EGG);
+                output.accept(ModItems.PETIT_SALE);
+                output.accept(ModItems.FRANC);
 
                 output.accept(ModBlocks.NIGHT_SOIL);
                 output.accept(ModBlocks.GARBAGE_HEAP);
