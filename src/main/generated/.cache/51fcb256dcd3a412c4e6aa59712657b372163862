@@ -6,6 +6,7 @@ ded376e1b90202354bd7b5f9a7579f136d5b6d1e assets/evil-frenchmen/items/frenchman_s
 ece8f41d35c8abe091e04296e0d9b71c5b27fb3a assets/evil-frenchmen/items/grapes.json
 dbc57d625e80e047f4f658d0064f81d552702e1e assets/evil-frenchmen/items/gum.json
 fbdabda835847ac51d7b0977aa8d466065fb2c8e assets/evil-frenchmen/items/hard_tack.json
+83b8e6aeaa4c9e65166ac7732f1c8d70cf142156 assets/evil-frenchmen/items/haussmann_spawn_egg.json
 712072c570bfd3d8d9a83988839e6bae2a72aa1c assets/evil-frenchmen/items/poo.json
 6a36e8f8fde7b60702c1d2b2b48ac81de5fba41d assets/evil-frenchmen/items/sea_salt.json
 3a28a936d6d5376a019bdbc959e7a036e7211f68 assets/evil-frenchmen/items/verjuice.json
@@ -16,6 +17,7 @@ d43c56315164ba7c2dd5714a58fd48faf0d1fb67 assets/evil-frenchmen/models/item/dough
 e2502e8fe911d38ba976d14cdeaca3b726da73e1 assets/evil-frenchmen/models/item/grapes.json
 30049a14e869e687affefa02a232afd144060af2 assets/evil-frenchmen/models/item/gum.json
 522434fae09a30055b7c412c7c8de64ce148d365 assets/evil-frenchmen/models/item/hard_tack.json
+967dd847f893b72472b63a3bf27834b3e6520435 assets/evil-frenchmen/models/item/haussmann_spawn_egg.json
 0c61601d25a0e0d5470fabb4ec8d04cde2c5e327 assets/evil-frenchmen/models/item/poo.json
 b532167e047aca5c432e126deafa9b393b701f73 assets/evil-frenchmen/models/item/sea_salt.json
 691a83af5ca356c14d5884c90c7efddf557a6515 assets/evil-frenchmen/models/item/verjuice.json

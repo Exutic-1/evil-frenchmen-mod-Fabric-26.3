@@ -13,10 +13,15 @@ import net.minecraft.world.entity.MobCategory;
 public class ModEntities {
     public static final ResourceKey<EntityType<?>> FRENCHMAN_KEY = ResourceKey.create(Registries.ENTITY_TYPE,
             Identifier.fromNamespaceAndPath(EvilFrenchmen.MOD_ID, "frenchman"));
+    public static final ResourceKey<EntityType<?>> HAUSSMANN_KEY = ResourceKey.create(Registries.ENTITY_TYPE,
+            Identifier.fromNamespaceAndPath(EvilFrenchmen.MOD_ID, "haussmann"));
 
     public static final EntityType<FrenchmanEntity> FRENCHMAN = Registry.register(BuiltInRegistries.ENTITY_TYPE,
             Identifier.fromNamespaceAndPath(EvilFrenchmen.MOD_ID, "frenchman"),
             EntityType.Builder.of(FrenchmanEntity::new, MobCategory.CREATURE).sized(1f, 2f).build(FRENCHMAN_KEY));
+    public static final EntityType<FrenchmanEntity> HAUSSMANN = Registry.register(BuiltInRegistries.ENTITY_TYPE,
+            Identifier.fromNamespaceAndPath(EvilFrenchmen.MOD_ID, "haussmann"),
+            EntityType.Builder.of(FrenchmanEntity::new, MobCategory.CREATURE).sized(1f, 2f).build(HAUSSMANN_KEY));
 
     public static void registerModEntities() {
         EvilFrenchmen.LOGGER.info("Registering mod entities for " + EvilFrenchmen.MOD_ID);

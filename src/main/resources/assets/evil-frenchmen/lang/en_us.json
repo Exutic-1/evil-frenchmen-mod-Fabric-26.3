@@ -4,6 +4,7 @@
   "item.evil-frenchmen.broken_bottle": "Broken Bottle",
 
   "item.evil-frenchmen.frenchman_spawn_egg": "Frenchman Spawn Egg",
+  "item.evil-frenchmen.haussmann_spawn_egg": "Haussmann Spawn Egg",
 
   "item.evil-frenchmen.hard_tack": "Hard Tack",
   "item.evil-frenchmen.grapes": "Grapes",
@@ -14,6 +15,7 @@
 
   "creativeTab.evil-frenchmen": "Evil Frenchmen",
 
-  "entity.evil-frenchmen.frenchman": "Frenchman"
+  "entity.evil-frenchmen.frenchman": "Frenchman",
+  "entity.evil-frenchmen.haussmann": "Haussmann"
 
 }

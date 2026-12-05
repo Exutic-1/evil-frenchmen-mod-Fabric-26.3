@@ -34,6 +34,8 @@ public class ModItems {
 
     public static final Item FRENCHMAN_SPAWN_EGG = registerItem("frenchman_spawn_egg", properties -> new SpawnEggItem(properties
             .spawnEgg(ModEntities.FRENCHMAN)));
+    public static final Item HAUSSMANN_SPAWN_EGG = registerItem("haussmann_spawn_egg", properties -> new SpawnEggItem(properties
+            .spawnEgg(ModEntities.HAUSSMANN)));
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
         return Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(EvilFrenchmen.MOD_ID, name),
